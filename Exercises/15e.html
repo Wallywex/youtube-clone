@@ -1,0 +1,52 @@
+<style>
+    body {
+  height: 3000px;
+}
+
+.product-container {
+  position: relative;
+  display: inline-block;
+}
+
+.product-image {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
+
+.promotion {
+  position: absolute;
+  top: 10px;
+  right: 0px;
+  background-color: black;
+  color: white;
+  font-family: Arial;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+.cart {
+    border: 2px solid black;
+    position: absolute;
+    bottom: 50px;
+    right: 100px; 
+    color: black;   
+    font-weight: bold;  
+    padding: 3px;
+    background-color: white;
+    cursor: pointer;
+    transition: background-color 0.55s;
+}
+.cart:hover {
+    background-color: black;
+    color: white;
+    
+}
+</style>
+<div class="product-container">
+<img class="product-image" src="Pictures/shopping.avif" alt="">
+<div class="promotion">20% off</div>
+<div class="cart">Add to cart</div>
+</div>
+

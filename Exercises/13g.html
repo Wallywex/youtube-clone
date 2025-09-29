@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>X</title>
+    <style>
+      .X-timeline {
+        display: flex;
+        align-items: top;
+        margin-top: 30px;
+        margin-left: 40px;
+      }
+      .display-picture {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        border-radius: 30px;
+      }
+      .post {
+        margin-left: 10px;
+        line-height: 1.5;
+      }
+      .displayname {
+        margin: 0;
+        font-weight: bold;
+        font-family: Arial;
+      }
+      .post-paragraph {
+        margin: 0;
+        width: 350px;
+        font-family: Arial;
+        margin-bottom: 8px;
+      }
+      .username {
+        font-weight: normal;
+        color: rgb(96, 96, 96);
+      }
+      .colored-area {
+        height: 100%;
+        width: 100px;
+        background-color: rgba(96, 96, 96, 0.3);
+        border-top-left-radius: 6px;
+        border-bottom-left-radius: 6px;
+        border-left-width: 1px;
+      }
+      .link {
+        margin-left: -1px;
+        width: 300px;
+        border: 2px solid rgba(0, 0, 0, 0.1);
+        border-top-right-radius: 6px;
+        border-bottom-right-radius: 6px;
+        padding-left: 10px;
+        line-height: 1.3;
+        padding-top: 8px;
+        
+      }
+      .url {
+        color: rgb(96, 96, 96);
+        margin-top: 0;
+        margin-bottom: 0;
+        font-family: Arial;
+      }
+      .link-text {
+        margin-top: 5px;
+        margin-bottom: 0;
+        font-family: Arial;
+        font-size: 15px;
+      }
+      .link-preview {
+        display: flex;
+        width: 350px;
+        height: 100px;
+        
+      }
+    </style>
+  </head>
+  <body>
+    <div class="X-timeline">
+      <img class="display-picture" src="Pictures/cat.jpg" alt="" />
+      <div>
+        <div class="post">
+          <p class="displayname">
+            supersimple.dev <span class="username">@SuperSimpleDev</span>
+          </p>
+          <p class="post-paragraph">
+            What is backend web development? A complete overview. New video is
+            up!
+          </p>
+        </div>
+        <div class="link-preview">
+          <div class="colored-area"></div>
+          <div class="link">
+            <p class="url">youtube.com</p>
+            <p class="link-text">
+              Backend web development - a complete overview (2021)
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

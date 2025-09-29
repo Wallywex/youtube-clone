@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .body {
+            height: 3000px;
+        }
+        .close-button {
+            position: absolute;
+            background-color: black;
+            color: white;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 20px;
+            left: -15px;
+            top: -20px;
+            
+        }
+        .modal {
+            width: 320px;
+            height: 180px;
+            background-color: rgba(96,96,96,0.5);
+            position: fixed;
+            bottom: 20px;
+            right: 15px;
+        }
+        .timestamp {
+            background-color: black;
+            color: white;
+            position: absolute;
+            right: 5px;
+            bottom: 5px;
+            font-family: Arial;
+            padding: 2px;
+        }
+    </style>
+</head>
+<body>
+    <body class="body">
+        
+        <div class="modal">
+            <div class="close-button">X</div>
+            <div class="timestamp">0:29</div>
+        </div>
+    </body>
+</body>
+</html>

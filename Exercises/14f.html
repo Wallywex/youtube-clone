@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .first-sidebar{
+            background-color: rgba(0,0,0,0.9);
+            position: fixed;
+            width: 100px;
+            top: 0;
+            bottom: 0;
+            left: 0;
+
+        }
+        .second-sidebar {
+            background-color: rgba(0,0,0,0.6);
+            position: fixed;
+            top: 0;
+            bottom: 0;
+            left: 100px;
+            width: 350px;
+        }
+        .user-picture {
+            height: 60px;
+            width: 60px;
+            border-radius: 30px;
+            object-fit: cover;
+            margin-left: 5px;
+            margin-top: 10px;
+        }
+        .user-pictures {
+            margin-top: 10px;
+            margin-left: 3px;
+        }
+        .header {
+            display: flex;
+            margin-left: 20px;
+            vertical-align: top;
+        }
+        .info {
+            font-family: Arial;
+            color: white;
+        }
+        .plus {
+            margin-left: 220px;
+            font-size: 30px;
+            margin-top: 10px;
+            font-weight: bold;
+            color: rgba(0,0,0,0.4);
+        }
+        .rooms {
+            margin-left: 20px;
+            margin-top: -30px;
+        }
+        .channel {
+            color: rgba(0,0,0,0.6);
+            
+        }
+    </style>
+
+</head>
+<body>
+    <div class="first-sidebar">
+        <div class="user-pictures">
+            <div>
+            <img class="user-picture" src="Pictures/cat.jpg" alt="">
+        </div>
+        <div>
+            <img class="user-picture" src="Pictures/cat2.jpg" alt="">
+        </div>
+        <div>
+            <img class="user-picture" src="Pictures/dog.jpg" alt="">
+        </div>
+        </div>
+    </div>
+    <div class="second-sidebar">
+        <div class="header">
+            <p class="info">INFO</p>
+            <P class="plus">+</P>
+        </div>
+        <div class="rooms">
+            <p class="channel"># <span class="new-videos">new-videos</span></p>
+            <p class="channel"># <span class="updates">updates</span></p>
+            <p class="channel"># <span class="faq">faq</span></p>
+        </div>
+    </div>
+</body>
+</html>
